@@ -236,9 +236,9 @@ st.markdown("""
     <div class="float-icon">📚</div>
     <div class="tara-label">CET AI Assistant</div>
     <div class="tara-heading">
-        <h1>Welcome, I am <span>Tara</span><br>Your CET AI Assistant</h1>
+        <h1>✨Welcome, I am <span>Tara</span><br>Your CET AI Assistant</h1>
         <div class="tara-divider"></div>
-        <p>GanitAnk</p>
+        <p>Keep Learning</p>
     </div>
 </div>
 """, unsafe_allow_html=True) 
@@ -346,7 +346,7 @@ with st.sidebar:
 </style>
 <div class="side-card">
 <div class="side-label"></div>
-<div class="side-name">Features</div>
+<div class="side-name">💡Features</div>
 <div class="side-divider"></div>
 <div class="side-sub">GanitAnk</div>
 </div>
