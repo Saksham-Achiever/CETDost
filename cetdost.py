@@ -348,7 +348,7 @@ with st.sidebar:
 <div class="side-label"></div>
 <div class="side-name">💡Features</div>
 <div class="side-divider"></div>
-<div class="side-sub">GanitAnk</div>
+<div class="side-sub">Believe in Yourself</div>
 </div>
 """, unsafe_allow_html=True)
    
